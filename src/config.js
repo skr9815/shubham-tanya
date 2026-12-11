@@ -77,5 +77,5 @@ export const wedding = {
   digitalInvitation: '/video/digital-invitation.mp4',
   // Photographer's AI face-recognition gallery: guests take a selfie and see only the photos they appear in.
   // Paste the gallery link here; a QR code for it is generated automatically. Leave empty to show "coming soon".
-  photoGallery: '',
+  photoGallery: 'https://photos.memoryboxindia.in/tanya-shubham/gallery/media',
 }
